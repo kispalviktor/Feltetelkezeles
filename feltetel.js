@@ -23,7 +23,17 @@
 // }
 
 // 3. Egy beolvasott X számnak írjuk ki az előjelét (pozitív, negatív vagy nulla)!
-// HF
+
+let x = Number(prompt("Adj meg egy számot:"));
+
+if (x > 0) {
+  console.log("pozitív");
+} else if (x < 0) {
+  console.log("negatív");
+} else {
+  console.log("nulla");
+}
+
 
 // 4. Kérjünk be egy számot és döntsük el, hogy egész szám-e! Csak ebben az esetben írassuk 
 // ki!
@@ -34,9 +44,20 @@
 //     console.log("A szám egész: " + szam3)
 // }
 
-// HF
 // 5. A program kérdezzen két számot, s utána írja ki a köztük lévő relációt. Például, ha a két
 // szám 3 és -6.12, akkor az eredmény: 3 > -6.12.
+
+let a = Number(prompt("Add meg az első számot:"));
+let b = Number(prompt("Add meg a második számot:"));
+
+if (a > b) {
+  console.log(a + " > " + b);
+} else if (a < b) {
+  console.log(a + " < " + b);
+} else {
+  console.log(a + " = " + b);
+}
+
 
 // 6. Írj programot, ami egy életkor alapján eldönti, hogy gyerek (0-6 év), iskolás (7-18),
 // dolgozó (19-60), illetve nyugdíjas-e az illető!
@@ -134,4 +155,35 @@ if(szokoEv == true){
 }
 else{
     console.log(evszam + " nem szökőév")
+}
+
+// 14. Kérjük be egy hónap sorszámát, majd írjuk ki a nevét!
+
+let honap = Number(prompt("Add meg a hónap sorszámát (1–12):"));
+let honapok = ["január", "február", "március", "április", "május", "június", "július", "augusztus", "szeptember", "október", "november", "december"];
+
+if (honap >= 1 && honap <= 12) {
+  console.log(honapok[honap - 1]);
+} else {
+  console.log("Érvénytelen hónapszám!");
+}
+
+
+// 15. Kérjük be egy dolgozat pontszámát 1 és 100 között és írjuk ki az érdemjegyet! 0-40:
+// elégtelen, 41-55: elégséges, 56-70: közepes, 71-85: jó, 86-100: jeles.
+
+let pont = Number(prompt("Add meg a dolgozat pontszámát (1–100):"));
+
+if (pont >= 0 && pont <= 40) {
+  console.log("elégtelen");
+} else if (pont >= 41 && pont <= 55) {
+  console.log("elégséges");
+} else if (pont >= 56 && pont <= 70) {
+  console.log("közepes");
+} else if (pont >= 71 && pont <= 85) {
+  console.log("jó");
+} else if (pont >= 86 && pont <= 100) {
+  console.log("jeles");
+} else {
+  console.log("Érvénytelen pontszám!");
 }
